@@ -238,3 +238,27 @@ address {
 .site-footer a {
   color: var(--gold);
 }
+
+.book-card .city {
+  color: var(--text-dim);
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+}
+
+.status-badge {
+  display: inline-block;
+  align-self: flex-start;
+  border: 1px solid var(--border);
+  color: var(--text-dim);
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  padding: 0.2rem 0.6rem;
+}
+
+.status-badge.published {
+  border-color: var(--gold);
+  color: var(--gold);
+}
